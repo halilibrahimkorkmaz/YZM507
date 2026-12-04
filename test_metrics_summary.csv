@@ -1,0 +1,3 @@
+method,MAE,RMSE,Bias,Exact_Count_Accuracy,mean_time_s
+"Baseline (Otsu+CCL, A>=40)",10.1333,13.2966,4.2667,0.0,0.045382
+Nihai (Pipeline_D),1.3333,1.6733,-1.2,0.2667,0.304761

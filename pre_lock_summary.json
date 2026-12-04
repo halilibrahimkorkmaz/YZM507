@@ -1,0 +1,597 @@
+{
+  "student_no": "264327009",
+  "student_name": "Halil İbrahim Korkmaz",
+  "seed": 29035,
+  "selected_frames_sha256": "d37063a5257989f0c09a2e6d3e4914df98b042ab75868d727fa75e28a358a107",
+  "stage_a_summary": {
+    "seed": 29035,
+    "subdirs": [
+      "01",
+      "01_ERR_SEG",
+      "01_GT",
+      "01_GT/SEG",
+      "01_GT/TRA",
+      "01_ST",
+      "01_ST/SEG",
+      "02",
+      "02_ERR_SEG",
+      "02_GT",
+      "02_GT/SEG",
+      "02_GT/TRA",
+      "02_ST",
+      "02_ST/SEG"
+    ],
+    "sequences": {
+      "01": {
+        "n_raw_frames": 92,
+        "raw_index_range": [
+          0,
+          91
+        ],
+        "n_tra_annotated_frames": 92,
+        "n_both_raw_and_tra": 92,
+        "n_gold_seg_frames": 30,
+        "n_silver_seg_frames": 92,
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "uint8",
+        "global_min": 0,
+        "global_max": 255,
+        "mean_of_frame_means": 3.9727,
+        "mean_of_frame_stds": 12.5409,
+        "median_of_frame_medians": 0.0,
+        "mean_pct_pixels_le_6": 92.41,
+        "sample_filename_pattern": "t000.tif",
+        "sample_tra_pattern": "man_track000.tif"
+      },
+      "02": {
+        "n_raw_frames": 92,
+        "raw_index_range": [
+          0,
+          91
+        ],
+        "n_tra_annotated_frames": 92,
+        "n_both_raw_and_tra": 92,
+        "n_gold_seg_frames": 20,
+        "n_silver_seg_frames": 92,
+        "shape": [
+          1024,
+          1024
+        ],
+        "dtype": "uint8",
+        "global_min": 0,
+        "global_max": 182,
+        "mean_of_frame_means": 2.0911,
+        "mean_of_frame_stds": 5.6075,
+        "median_of_frame_medians": 0.0,
+        "mean_pct_pixels_le_6": 92.85,
+        "sample_filename_pattern": "t000.tif",
+        "sample_tra_pattern": "man_track000.tif"
+      }
+    },
+    "polarity_and_diversity": {
+      "verified_on": "01/t000.tif + 01_ST/SEG/man_seg000.tif",
+      "cells_bright_bg_dark": true,
+      "foreground_mean_intensity": 35.67,
+      "background_mean_intensity": 1.41,
+      "background_p99_intensity": 10.0,
+      "cell_count_in_t000": 23,
+      "binary_cc_in_t000": 22,
+      "cell_area_min_px": 2188,
+      "cell_area_max_px": 5481,
+      "cell_mean_intensity_min": 3.47,
+      "cell_mean_intensity_max": 101.35,
+      "uint8_conversion_note": "Görüntüler doğrudan uint8 (8-bit) olduğundan kayıpsız olduğu gibi kullanılır; 16-bit gelmesi halinde to_uint8_deterministic() tanımlıdır."
+    }
+  },
+  "stage_c_visual_check_notes": [
+    {
+      "group": "dev",
+      "frame_index": 34,
+      "tra_count": 24,
+      "st_binary_cc": 23,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 40,
+      "tra_count": 24,
+      "st_binary_cc": 22,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 48,
+      "tra_count": 24,
+      "st_binary_cc": 24,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 49,
+      "tra_count": 24,
+      "st_binary_cc": 23,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 69,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 75,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 76,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 77,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 90,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "dev",
+      "frame_index": 91,
+      "tra_count": 20,
+      "st_binary_cc": 20,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "val",
+      "frame_index": 7,
+      "tra_count": 23,
+      "st_binary_cc": 23,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    },
+    {
+      "group": "val",
+      "frame_index": 10,
+      "tra_count": 23,
+      "st_binary_cc": 22,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "val",
+      "frame_index": 11,
+      "tra_count": 23,
+      "st_binary_cc": 22,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "val",
+      "frame_index": 24,
+      "tra_count": 24,
+      "st_binary_cc": 23,
+      "dim_marker_count_mean_lt_8": 4,
+      "note": "Temas eden hücre veya ST/TRA sınır farkı mevcut"
+    },
+    {
+      "group": "val",
+      "frame_index": 60,
+      "tra_count": 21,
+      "st_binary_cc": 21,
+      "dim_marker_count_mean_lt_8": 1,
+      "note": "Çok düşük parlaklıklı (soluk GFP) hücreler mevcut"
+    }
+  ],
+  "baseline_grid": [
+    {
+      "min_area": 0,
+      "dev_MAE": 749.1,
+      "dev_RMSE": 751.8882,
+      "dev_Bias": 749.1,
+      "mean_time_s": 0.771611,
+      "preds": [
+        886,
+        823,
+        872,
+        788,
+        679,
+        726,
+        727,
+        709,
+        758,
+        744
+      ]
+    },
+    {
+      "min_area": 15,
+      "dev_MAE": 23.7,
+      "dev_RMSE": 24.5581,
+      "dev_Bias": 23.7,
+      "mean_time_s": 0.055587,
+      "preds": [
+        49,
+        62,
+        50,
+        47,
+        47,
+        44,
+        35,
+        43,
+        47,
+        34
+      ]
+    },
+    {
+      "min_area": 25,
+      "dev_MAE": 8.8,
+      "dev_RMSE": 9.7263,
+      "dev_Bias": 8.8,
+      "mean_time_s": 0.040898,
+      "preds": [
+        30,
+        39,
+        29,
+        30,
+        30,
+        31,
+        29,
+        30,
+        38,
+        23
+      ]
+    },
+    {
+      "min_area": 35,
+      "dev_MAE": 3.7,
+      "dev_RMSE": 4.4609,
+      "dev_Bias": 2.9,
+      "mean_time_s": 0.03344,
+      "preds": [
+        24,
+        30,
+        22,
+        22,
+        24,
+        24,
+        27,
+        25,
+        30,
+        22
+      ]
+    },
+    {
+      "min_area": 40,
+      "dev_MAE": 2.3,
+      "dev_RMSE": 3.0822,
+      "dev_Bias": 0.9,
+      "mean_time_s": 0.033621,
+      "preds": [
+        24,
+        26,
+        20,
+        21,
+        21,
+        22,
+        26,
+        21,
+        27,
+        22
+      ]
+    },
+    {
+      "min_area": 50,
+      "dev_MAE": 3.0,
+      "dev_RMSE": 3.7148,
+      "dev_Bias": -2.0,
+      "mean_time_s": 0.029252,
+      "preds": [
+        21,
+        24,
+        17,
+        19,
+        21,
+        16,
+        24,
+        17,
+        23,
+        19
+      ]
+    },
+    {
+      "min_area": 65,
+      "dev_MAE": 4.5,
+      "dev_RMSE": 4.8683,
+      "dev_Bias": -3.9,
+      "mean_time_s": 0.027718,
+      "preds": [
+        19,
+        19,
+        16,
+        18,
+        19,
+        15,
+        24,
+        16,
+        18,
+        18
+      ]
+    },
+    {
+      "min_area": 80,
+      "dev_MAE": 5.0,
+      "dev_RMSE": 5.4222,
+      "dev_Bias": -4.4,
+      "mean_time_s": 0.027754,
+      "preds": [
+        18,
+        19,
+        14,
+        18,
+        18,
+        15,
+        24,
+        16,
+        18,
+        17
+      ]
+    },
+    {
+      "min_area": 100,
+      "dev_MAE": 5.6,
+      "dev_RMSE": 6.229,
+      "dev_Bias": -5.6,
+      "mean_time_s": 0.025362,
+      "preds": [
+        17,
+        19,
+        14,
+        15,
+        18,
+        14,
+        21,
+        16,
+        16,
+        15
+      ]
+    },
+    {
+      "min_area": 150,
+      "dev_MAE": 7.7,
+      "dev_RMSE": 8.0561,
+      "dev_Bias": -7.7,
+      "mean_time_s": 0.024284,
+      "preds": [
+        15,
+        13,
+        13,
+        14,
+        17,
+        14,
+        16,
+        15,
+        13,
+        14
+      ]
+    },
+    {
+      "min_area": 200,
+      "dev_MAE": 8.7,
+      "dev_RMSE": 8.9944,
+      "dev_Bias": -8.7,
+      "mean_time_s": 0.023277,
+      "preds": [
+        14,
+        12,
+        12,
+        13,
+        15,
+        14,
+        15,
+        14,
+        12,
+        13
+      ]
+    },
+    {
+      "min_area": 300,
+      "dev_MAE": 9.4,
+      "dev_RMSE": 9.6954,
+      "dev_Bias": -9.4,
+      "mean_time_s": 0.022525,
+      "preds": [
+        11,
+        12,
+        12,
+        13,
+        14,
+        13,
+        15,
+        13,
+        11,
+        13
+      ]
+    }
+  ],
+  "baseline_min_area_frozen": 40,
+  "hist_match_reference_dev_frame": "01/t069.tif",
+  "best_fixed_thresh_dev": 15,
+  "best_adaptive_params_dev": {
+    "block_size": 121,
+    "C": -4.0
+  },
+  "best_watershed_min_distance_dev": 14,
+  "candidate_pipelines": {
+    "Pipeline_A": {
+      "id": "P_A_clahe_adapt_morph_ccl",
+      "description": "CLAHE(2.0,8x8) -> Gaussian 5x5 (s=1.2) -> Adaptif Gauss -> Open(3)+Close(5)+HoleFill -> CCL",
+      "config": {
+        "intensity": "clahe_2_8",
+        "filter": "gauss_5x5_s12",
+        "filter_first": false,
+        "segmentation": "adaptive_gauss",
+        "seg_params": {
+          "block_size": 121,
+          "C": -4.0
+        },
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": false,
+        "min_area": 250
+      }
+    },
+    "Pipeline_B": {
+      "id": "P_B_stretch_adapt_morph_ws",
+      "description": "Stretch(p0.5-99.5) -> Gaussian 5x5 (s=1.2) -> Adaptif Gauss(B=121,C=-4.0) -> Open(3)+Close(5)+HoleFill -> Watershed(d=14)",
+      "config": {
+        "intensity": "stretch_p05_995",
+        "filter": "gauss_5x5_s12",
+        "filter_first": false,
+        "segmentation": "adaptive_gauss",
+        "seg_params": {
+          "block_size": 121,
+          "C": -4.0
+        },
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 250,
+        "min_distance": 14,
+        "h_prominence": 4.0,
+        "dist_sigma": 3.0
+      }
+    },
+    "Pipeline_C": {
+      "id": "P_C_gauss_triangle_morph_ws",
+      "description": "Original -> Gaussian 5x5 (s=1.2) -> Zack Triangle -> Open(3)+Close(5)+HoleFill -> Watershed(d=14)",
+      "config": {
+        "intensity": "original",
+        "filter": "gauss_5x5_s12",
+        "filter_first": false,
+        "segmentation": "triangle",
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 250,
+        "min_distance": 14,
+        "h_prominence": 4.0,
+        "dist_sigma": 3.0
+      }
+    },
+    "Pipeline_D": {
+      "id": "P_D_gauss_log_otsu_morph_ws",
+      "description": "Gaussian 5x5 (s=1.2, ön) -> Log Dönüşümü -> Küresel Otsu -> Open(3)+Close(5)+HoleFill -> Watershed(d=14)",
+      "config": {
+        "intensity": "log",
+        "filter": "gauss_5x5_s12",
+        "filter_first": true,
+        "segmentation": "otsu",
+        "morph_ops": [
+          [
+            "open",
+            3
+          ],
+          [
+            "close",
+            5
+          ]
+        ],
+        "fill_holes": true,
+        "watershed": true,
+        "min_area": 250,
+        "min_distance": 14,
+        "h_prominence": 4.0,
+        "dist_sigma": 3.0
+      }
+    }
+  },
+  "selected_winner_pipeline": "Pipeline_D",
+  "selected_winner_config": {
+    "intensity": "log",
+    "filter": "gauss_5x5_s12",
+    "filter_first": true,
+    "segmentation": "otsu",
+    "morph_ops": [
+      [
+        "open",
+        3
+      ],
+      [
+        "close",
+        5
+      ]
+    ],
+    "fill_holes": true,
+    "watershed": true,
+    "min_area": 250,
+    "min_distance": 14,
+    "h_prominence": 4.0,
+    "dist_sigma": 3.0
+  },
+  "selected_winner_validation_metrics": {
+    "pipeline": "Pipeline_D",
+    "exp_id": "P_D_gauss_log_otsu_morph_ws",
+    "description": "Gaussian 5x5 (s=1.2, ön) -> Log Dönüşümü -> Küresel Otsu -> Open(3)+Close(5)+HoleFill -> Watershed(d=14)",
+    "dev_MAE": 1.3,
+    "validation_MAE": 0.8,
+    "validation_RMSE": 1.2649,
+    "validation_bias": -0.8,
+    "mean_time_s": 0.677285,
+    "complexity_steps": 7,
+    "val_predictions": "[21, 23, 23, 22, 21]",
+    "selected": true
+  },
+  "test_references_read": false
+}

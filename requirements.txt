@@ -1,0 +1,15 @@
+# Python 3.12.10 ortamında doğrulanmış tam paket sürümleri
+numpy==2.5.0
+opencv-python==4.13.0.92
+scipy==1.18.1
+scikit-image==0.26.0
+matplotlib==3.11.2
+pandas==3.0.6
+tifffile==2026.11.26
+imagecodecs==2026.11.11
+pillow==12.2.0
+reportlab==5.0.1
+pypdfium2==5.12.1
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
