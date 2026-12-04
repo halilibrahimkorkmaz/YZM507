@@ -1,0 +1,8 @@
+data/
+output_figures/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.tif
+*.tiff
+*.pdf
